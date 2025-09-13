@@ -12,7 +12,13 @@
     animation: App-logo-spin infinite 20s linear;
   }
 }
-
+.card,
+.btn,
+.nav-link,
+h1, h2, h3, h4, h5, h6,
+p, span, a, li {
+  font-family: 'Nunito', sans-serif !important;
+}
 .App-header {
   background-color: #282c34;
   min-height: 100vh;
